@@ -29,7 +29,7 @@ export default function WaterLevelDashboard() {
       <Header />
       <div className="flex">
         <div className="flex-1 p-6">
-          <PageHeader />
+          <PageHeader title="Registro Histórico" Icon={Database} />
           <div className="bg-white rounded-lg shadow-sm border p-6 mb-6">
             <Controls />
             <DataTable data={tableData} />

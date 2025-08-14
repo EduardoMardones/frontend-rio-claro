@@ -30,7 +30,7 @@ export default function UserDataTable() {
       <Header />
       <div className="flex">
         <div className="flex-1 p-6">
-          <PageHeader />
+          <PageHeader title="Registro de Usuarios" Icon={User} />
           <div className="bg-white rounded-lg shadow-sm border p-6 mb-6">
             <Controls />
             <UserTable users={users} />
