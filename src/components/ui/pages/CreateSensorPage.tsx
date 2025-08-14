@@ -8,13 +8,14 @@ export default function CreateSensorPage() {
   
 
   const sidebarItems = [
-    { icon: BarChart3, label: "Nivel Sensores", active: false },
-    { icon: Database, label: "Registro Histórico", active: false },
-    { icon: User, label: "Registro Usuarios", active: false },
-    { icon: Activity, label: "Registro Estaciones", active: false },
-    { icon: UserCheck, label: "Crear Usuario", active: false },
-    { icon: MapPin, label: "Crear Estación", active: true },
-  ];
+  { icon: BarChart3, label: "Nivel Sensores", active: false, route: "/nivel-sensores" },
+  { icon: Database, label: "Registro Histórico", active: false, route: "/registro-historico" },
+  { icon: User, label: "Registro Usuarios", active: false, route: "/registro-usuarios" },
+  { icon: Activity, label: "Registro Estaciones", active: false, route: "/registro-estaciones" },
+  { icon: UserCheck, label: "Crear Usuario", active: false, route: "/crear-usuario" },
+  { icon: MapPin, label: "Crear Estación", active: true, route: "/crear-estacion" },
+];
+
 
   return (
     <div className="min-h-screen bg-[#f1f7fd]">

@@ -1,11 +1,19 @@
-// src/components/LoginForm.tsx
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { User } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 export default function LoginForm() {
+  const navigate = useNavigate();
+
+  const handleLogin = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Aquí podrías validar credenciales
+    navigate("/nivel-sensores"); // Cambia a HomeSensorDashboard
+  };
+
   return (
     <div className="flex flex-col items-center justify-center px-6 py-12">
       {/* Welcome section */}
@@ -24,7 +32,7 @@ export default function LoginForm() {
       {/* Login card */}
       <Card className="w-full max-w-md shadow-lg">
         <CardContent className="p-8">
-          <form className="space-y-6">
+          <form className="space-y-6" onSubmit={handleLogin}>
             <div className="space-y-2">
               <Label htmlFor="email" className="text-sm font-medium" style={{ color: "#000000" }}>
                 Email
