@@ -4,9 +4,10 @@ import './index.css'
 import WaterLevelDashboard from './components/ui/pages/WaterLevelTable'
 import UserDataTable from './components/ui/pages/UserDataTable'
 import SensorDataTable from './components/ui/pages/SensorDataTable'
+import HomeSensorDashboard from './components/ui/pages/HomeSensorDashboard'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <SensorDataTable />
+    <HomeSensorDashboard />
   </StrictMode>,
 )
