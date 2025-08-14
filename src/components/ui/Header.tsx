@@ -5,10 +5,6 @@ export default function Header() {
     <header className="bg-[#ffffff] border-b border-[#e9edf5] px-6 py-4">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          {/* Municipality Logo */}
-          <div className="w-12 h-12 bg-[#2a467e] rounded-lg flex items-center justify-center">
-            <div className="text-white text-xs font-bold">MP</div>
-          </div>
 
           {/* River Logo */}
           <div className="w-12 h-12 bg-[#171c26] rounded-full flex items-center justify-center">
