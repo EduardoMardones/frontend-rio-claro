@@ -4,7 +4,7 @@ import Controls from "@/components/ui/Controls";
 import DataTable from "@/components/ui/DataTable";
 import Pagination from "@/components/ui/Pagination";
 import Sidebar from "@/components/ui/Sidebar";
-import { Bell, User, BarChart3, Database, MapPin, Activity } from "lucide-react";
+import { UserCheck, Activity, User, BarChart3, Database, MapPin } from "lucide-react";
 
 export default function WaterLevelDashboard() {
   const tableData = [
@@ -16,12 +16,13 @@ export default function WaterLevelDashboard() {
   ];
 
   const sidebarItems = [
-    { icon: Bell, label: "Registro Alertas", active: false },
-    { icon: BarChart3, label: "Nivel Sensores", active: false },
-    { icon: Database, label: "Registro Histórico", active: true },
+    { icon: BarChart3, label: "Nivel Sensores", active: true },
+    { icon: Database, label: "Registro Histórico", active: false },
     { icon: User, label: "Registro Usuarios", active: false },
-    { icon: MapPin, label: "Registro Estaciones", active: false },
-    { icon: Activity, label: "Estado Sensores", active: false },
+    { icon: Activity, label: "Registro Estaciones", active: false },
+    { icon: UserCheck, label: "Crear Usuario", active: false },
+    { icon: MapPin, label: "Crear Estación", active: false },
+    
   ];
 
   return (

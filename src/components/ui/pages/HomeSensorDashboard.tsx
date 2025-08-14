@@ -1,7 +1,7 @@
 import Header from "@/components/ui/Header";
 import PageHeader from "@/components/ui/PageHeader";
 import Sidebar from "@/components/ui/Sidebar";
-import { Bell, User, BarChart3, Database, MapPin, Activity, ChevronDown, ChevronUp } from "lucide-react";
+import { Activity,UserCheck, User, BarChart3, Database, MapPin, ChevronDown, ChevronUp } from "lucide-react";
 import { SensorCard } from "../SensorCard";
 import { WaterLevelChart } from "@/components/ui/WaterLevelChart";
 
@@ -35,12 +35,12 @@ export default function HomeSensorDashboard() {
 ];
 
   const sidebarItems = [
-    { icon: Bell, label: "Registro Alertas", active: false },
     { icon: BarChart3, label: "Nivel Sensores", active: true },
     { icon: Database, label: "Registro Histórico", active: false },
     { icon: User, label: "Registro Usuarios", active: false },
-    { icon: MapPin, label: "Registro Estaciones", active: false },
-    { icon: Activity, label: "Estado Sensores", active: false },
+    { icon: Activity, label: "Registro Estaciones", active: false },
+    { icon: UserCheck, label: "Crear Usuario", active: false },
+    { icon: MapPin, label: "Crear Estación", active: false },
   ];
 
   return (

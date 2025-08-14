@@ -11,6 +11,6 @@ import CreateSensorPage from './components/ui/pages/CreateSensorPage'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <CreateSensorPage/>
+    <UserDataTable/>
   </StrictMode>,
 )

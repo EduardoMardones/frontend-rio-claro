@@ -14,7 +14,7 @@ export default function Sidebar({ items }: SidebarProps) {
       {items.map((item, index) => (
         <div
           key={index}
-          className={`flex flex-col items-center gap-2 p-4 rounded-lg ${
+          className={`flex flex-col items-center gap-2 p-4 rounded-lg cursor-pointer ${
             item.active ? "bg-white/20 text-white" : "text-white/80 hover:bg-white/10"
           }`}
         >

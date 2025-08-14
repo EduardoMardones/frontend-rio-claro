@@ -4,7 +4,7 @@ import Controls from "@/components/ui/Controls";
 import SensorTable from "@/components/ui/SensorTable";
 import Pagination from "@/components/ui/Pagination";
 import Sidebar from "@/components/ui/Sidebar";
-import { Bell, User, BarChart3, Database, MapPin, Activity } from "lucide-react";
+import { User, BarChart3, Database, MapPin, Activity, UserCheck } from "lucide-react";
 
 export default function SensorDataTable() {
   const rows = [
@@ -13,12 +13,12 @@ export default function SensorDataTable() {
 ];
 
   const sidebarItems = [
-    { icon: Bell, label: "Registro Alertas", active: false },
     { icon: BarChart3, label: "Nivel Sensores", active: false },
     { icon: Database, label: "Registro Histórico", active: false },
     { icon: User, label: "Registro Usuarios", active: false },
-    { icon: MapPin, label: "Registro Estaciones", active: true },
-    { icon: Activity, label: "Estado Sensores", active: false },
+    { icon: Activity, label: "Registro Estaciones", active: true },
+    { icon: UserCheck, label: "Crear Usuario", active: false },
+    { icon: MapPin, label: "Crear Estación", active: false },
   ];
 
   return (
