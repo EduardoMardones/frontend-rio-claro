@@ -8,8 +8,8 @@ import { Bell, User, BarChart3, Database, MapPin, Activity } from "lucide-react"
 
 export default function SensorDataTable() {
   const rows = [
-  { id: 1, nombre: "Sensor 1", modelo: "Siemens xp4", encargado: "Juan Morales", latitud: "39.2781", longitud: "71.9693", ultMantenimiento: "03/05/2025" },
-  { id: 2, nombre: "Sensor 2", modelo: "Siemens xp4", encargado: "Raúl Molina", latitud: "39.2781", longitud: "71.9693", ultMantenimiento: "04/05/2025" },
+  { id: 1, nombre: "Sensor 1", modelo: "Siemens xp4", encargado: "Juan Morales", latitud: "-39.2781", longitud: "-71.9123", ultMantenimiento: "03/05/2025" },
+  { id: 2, nombre: "Sensor 2", modelo: "Siemens xp4", encargado: "Raúl Molina", latitud: "-39.2541", longitud: "-71.9693", ultMantenimiento: "04/05/2025" },
 ];
 
   const sidebarItems = [

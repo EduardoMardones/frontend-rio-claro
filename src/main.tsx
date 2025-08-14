@@ -8,6 +8,6 @@ import HomeSensorDashboard from './components/ui/pages/HomeSensorDashboard'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <HomeSensorDashboard />
+    <SensorDataTable />
   </StrictMode>,
 )

@@ -1,19 +1,19 @@
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Legend } from "recharts"
 
 const data = [
-  { time: "08:00", historico: 100, actual: 95, peligro: 200 },
-  { time: "08:15", historico: 85, actual: 80, peligro: 200 },
-  { time: "08:30", historico: 110, actual: 105, peligro: 200 },
-  { time: "08:45", historico: 95, actual: 85, peligro: 200 },
-  { time: "09:00", historico: 120, actual: 115, peligro: 200 },
-  { time: "09:15", historico: 90, actual: 85, peligro: 200 },
+  { time: "08:00", historico: 75, actual: 95, peligro: 150 },
+  { time: "08:15", historico: 85, actual: 80, peligro: 150 },
+  { time: "08:30", historico: 110, actual: 105, peligro: 150 },
+  { time: "08:45", historico: 95, actual: 105, peligro: 150 },
+  { time: "09:00", historico: 120, actual: 115, peligro: 150 },
+  { time: "09:15", historico: 90, actual: 85, peligro: 150 },
 ]
 
 interface WaterLevelChartProps {
   sensorId: string
 }
 
-export function WaterLevelChart({ sensorId }: WaterLevelChartProps) {
+export function WaterLevelChart({}: WaterLevelChartProps) {
   return (
     <div className="bg-white p-6 rounded-lg border border-[#e9eef4]">
       <div className="h-80">
@@ -22,8 +22,8 @@ export function WaterLevelChart({ sensorId }: WaterLevelChartProps) {
             <CartesianGrid strokeDasharray="3 3" stroke="#e9eef4" />
             <XAxis dataKey="time" axisLine={false} tickLine={false} tick={{ fontSize: 12, fill: "#666" }} />
             <YAxis
-              domain={[0, 320]}
-              ticks={[0, 40, 80, 120, 160, 200, 240, 280, 320]}
+              domain={[0, 200]}
+              ticks={[0, 25, 50, 75, 100, 125, 150, 175, 200]}
               axisLine={false}
               tickLine={false}
               tick={{ fontSize: 12, fill: "#666" }}

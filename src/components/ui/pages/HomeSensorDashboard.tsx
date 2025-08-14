@@ -3,6 +3,9 @@ import PageHeader from "@/components/ui/PageHeader";
 import Sidebar from "@/components/ui/Sidebar";
 import { Bell, User, BarChart3, Database, MapPin, Activity, ChevronDown, ChevronUp } from "lucide-react";
 import { SensorCard } from "../SensorCard";
+import { WaterLevelChart } from "@/components/ui/WaterLevelChart";
+
+
 export default function HomeSensorDashboard() {
   
 
@@ -50,7 +53,10 @@ export default function HomeSensorDashboard() {
             {sensors.map((sensor) => (
           <SensorCard key={sensor.sensorId} {...sensor} />
         ))}
+        
           </div>
+          <WaterLevelChart sensorId="1" />
+
         </div>
         <Sidebar items={sidebarItems} />
       </div>
