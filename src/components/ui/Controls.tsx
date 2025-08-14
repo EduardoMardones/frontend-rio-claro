@@ -3,7 +3,7 @@ import { Filter, Search, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
-import DesplegableExportar from "./DesplegableExport";
+import ExportFilter from "./DesplegableExport";
 
 export default function Controls() {
   const [open, setOpen] = useState(false);
@@ -39,13 +39,13 @@ export default function Controls() {
         </Button>
       </div>
 
-      {/* Sheet con el desplegable */}
+      {/* Sheet con el formulario de exportación */}
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetContent side="right" className="w-[400px]">
           <SheetHeader>
             <SheetTitle>Exportar datos</SheetTitle>
           </SheetHeader>
-          <DesplegableExportar />
+          <ExportFilter onClose={() => setOpen(false)} />
         </SheetContent>
       </Sheet>
     </>
