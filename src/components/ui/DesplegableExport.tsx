@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { useState } from "react";
+import { CheckCircle } from "lucide-react";
 
 interface ExportFilterProps {
   onClose: () => void; // para cerrar el DesplegableExport
@@ -85,7 +86,10 @@ export default function ExportFilter({ onClose }: ExportFilterProps) {
       <Dialog open={showDialog} onOpenChange={setShowDialog}>
         <DialogContent className="sm:max-w-md text-center p-6">
             <DialogHeader>
-            <DialogTitle>✅ Exportación realizada correctamente</DialogTitle>
+              <DialogTitle className="flex items-center justify-center gap-2">
+                <CheckCircle className="w-10 h-10 text-green-500" />
+                Exportación realizada correctamente
+              </DialogTitle>
             </DialogHeader>
       </DialogContent>
         </Dialog>

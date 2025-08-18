@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Filter, Search, Download } from "lucide-react";
+import { Filter, Search, Download, Edit, Trash } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -29,14 +29,30 @@ export default function Controls() {
           </div>
         </div>
 
-        {/* Botón que abre el sheet */}
-        <Button
-          className="bg-[#14804a] hover:bg-[#14804a]/90 text-white"
-          onClick={() => setOpen(true)}
-        >
-          <Download className="w-4 h-4 mr-2" />
-          Exportar
-        </Button>
+        {/* Botones de acciones y exportar */}
+        <div className="flex items-center gap-2">
+          <Button
+            variant="outline"
+            size="sm"
+            className="border-[#d1d1d1] bg-transparent"
+          >
+            <Edit className="w-4 h-4" />
+          </Button>
+          <Button
+            variant="outline"
+            size="sm"
+            className="border-[#d1d1d1] bg-transparent text-red-500"
+          >
+            <Trash className="w-4 h-4" />
+          </Button>
+          <Button
+            className="bg-[#14804a] hover:bg-[#14804a]/90 text-white"
+            onClick={() => setOpen(true)}
+          >
+            <Download className="w-4 h-4 mr-2" />
+            Exportar
+          </Button>
+        </div>
       </div>
 
       {/* Sheet con el formulario de exportación */}
