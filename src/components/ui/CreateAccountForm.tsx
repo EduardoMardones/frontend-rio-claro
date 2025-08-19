@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 
 export default function CreateAccountForm() {
   return (
-    <div className="max-w-2xl mx-auto py-12">
+    <div className="max-w-3xl mx-auto py-12">
       <div className="bg-white rounded-2xl shadow-lg p-8">
         {/* Form Header */}
         <div className="flex items-center gap-3 mb-8">

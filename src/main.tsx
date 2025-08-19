@@ -9,6 +9,7 @@ import HomeSensorDashboard from './components/ui/pages/HomeSensorDashboard'
 import LoginPage from './components/ui/pages/LoginPage'
 import CreateAccountPage from './components/ui/pages/CreateAccountPage'
 import CreateSensorPage from './components/ui/pages/CreateSensorPage'
+import PerfilPage from './components/ui/pages/PerfilPage';
 
 createRoot(document.getElementById("root")!).render(
   <BrowserRouter>
@@ -20,7 +21,7 @@ createRoot(document.getElementById("root")!).render(
       <Route path="/registro-historico" element={<WaterLevelDashboard />} />
       <Route path="/crear-estacion" element={<CreateSensorPage />} />          
       <Route path="/registro-estaciones" element={<SensorDataTable />} />
-
+      <Route path="/perfil" element={<PerfilPage />} />   
     </Routes>
   </BrowserRouter>
 );
